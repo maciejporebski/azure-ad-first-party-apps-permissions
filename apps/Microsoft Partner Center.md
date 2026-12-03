@@ -1,11 +1,6 @@
 # Microsoft Partner Center
 ## Service Principal Names
-- https://accountmgmtservice.dce.mp.microsoft.com
-- https://reseller.microsoft.com
-- https://partnerapi.store.microsoft.com
-- https://partnercenterapi.store.microsoft.com
-- https://api.partnercenter.microsoft.com
-- fa3d9a0c-3fb0-42cc-9193-47c7ecd2edbd
+- fabfbdc4-5751-471c-ac43-3826fa1afc31
 
  ## Permissions
 - [Application Permissions](#application-permissions)
@@ -22,5 +17,5 @@ Your application needs to access the API as the signed-in user.
 
 | Role | Role Id | Display Name | Description |
 |---|---|---|---|
-| user_impersonation | 1cebfa2a-fb4d-419e-b5f9-839b4383e05a | Access Partner Center | Allow the application to access Partner Center on behalf of the signed-in user. |
+| user_impersonation | 19100071-af88-4383-aab5-a3f43a437f30 | Partner Center | Partner Center |
 
