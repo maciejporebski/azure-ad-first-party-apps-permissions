@@ -64,22 +64,22 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| AirAdminAction.tenant.read | cc02f7ae-3d9b-42c9-bc91-3424d92c5547 | AirAdminAction.tenant.read | This allows the app to read AirAdminAction alerts |
-| AirAdminAction.tenant.write | 43f2aa58-36d7-421e-8628-fbe9b129bf76 | AirAdminAction.tenant.write | This allows apps to write the AirAdminAction alerts |
-| alert.read | 6b300195-82d7-4a39-a7bc-0510371998cc | alert.read | This allows user to read Office 365 alerts. |
-| alert.write | bcc2bc0d-d08c-412a-b24d-f6f78d714bdc | alert.write | This allows user to change Office 365 alerts. |
-| AtpStandardPolicy.Tenant.Read | b87cb2cc-0570-4e76-9606-3528d5fb44e7 | AtpStandardPolicy.Tenant.Read | AtpStandardPolicy.Tenant.Read |
-| AtpStandardPolicy.Tenant.Write | 9945d5be-d9cb-45d0-b347-3f827c0d374d | AtpStandardPolicy.Tenant.Write | AtpStandardPolicy.Tenant.Write |
-| LabelAnalyticsActivityData.Read.All | 2da9421b-01d5-43ec-9c8e-b1bfa4a8b2bb | LabelAnalyticsActivityData.Read.All | LabelAnalyticsActivityData.Read.All |
-| M365ContentExplorer.Read.All | b80e6cec-e423-411f-8c98-7fe5a25ca7cf | M365ContentExplorer.Read.All | This allows user to read M365ContentExplorer |
-| MessageTrace.Read.All | 06ab0d31-7112-476e-a479-66394bec63d6 | MessageTrace.Read.All | MessageTrace.Read.All |
-| mtproleinfo.read | 6f44fc23-ea08-4666-8329-85597e11bdcd | mtproleinfo.read | This allows user to read MtpRoleInfo |
-| Purview.DataAccess.All | 739f66f6-655e-48e4-b5bd-2bbeb6077954 | Purview.DataAccess.All | Purview.DataAccess.All |
-| QuarantinedMessage.Read.All | 3e4e080e-55db-4fa9-8d68-0d9199d4c792 | QuarantinedMessage.Read.All | QuarantinedMessage.Read.All |
-| RbacAccessCheck.read | 384a8502-84c5-41d9-a875-7834b77c8005 | RbacAccessCheck.read | This Allows User to read the Rbac Roles |
-| RbacTenantStatus.Read | edfd2d1c-b4b5-4b83-b5e8-c38594e49c26 | RbacTenantStatus.Read | RbacTenantStatus.Read |
-| RbacTenantStatus.Write | 4e26c42d-fab0-4daa-9ea6-d860a28aa7d0 | RbacTenantStatus.Write | RbacTenantStatus.Write |
-| TenantLicenseStatus.Read.All | 27787a44-0423-4f0d-a417-1276c93397fb | TenantLicenseStatus.Read.All | TenantLicenseStatus.Read.All |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| AirAdminAction.tenant.read | cc02f7ae-3d9b-42c9-bc91-3424d92c5547 | AirAdminAction.tenant.read | This allows the app to read AirAdminAction alerts | Admin |
+| AirAdminAction.tenant.write | 43f2aa58-36d7-421e-8628-fbe9b129bf76 | AirAdminAction.tenant.write | This allows apps to write the AirAdminAction alerts | Admin |
+| alert.read | 6b300195-82d7-4a39-a7bc-0510371998cc | alert.read | This allows user to read Office 365 alerts. | User |
+| alert.write | bcc2bc0d-d08c-412a-b24d-f6f78d714bdc | alert.write | This allows user to change Office 365 alerts. | User |
+| AtpStandardPolicy.Tenant.Read | b87cb2cc-0570-4e76-9606-3528d5fb44e7 | AtpStandardPolicy.Tenant.Read | AtpStandardPolicy.Tenant.Read | User |
+| AtpStandardPolicy.Tenant.Write | 9945d5be-d9cb-45d0-b347-3f827c0d374d | AtpStandardPolicy.Tenant.Write | AtpStandardPolicy.Tenant.Write | User |
+| LabelAnalyticsActivityData.Read.All | 2da9421b-01d5-43ec-9c8e-b1bfa4a8b2bb | LabelAnalyticsActivityData.Read.All | LabelAnalyticsActivityData.Read.All | User |
+| M365ContentExplorer.Read.All | b80e6cec-e423-411f-8c98-7fe5a25ca7cf | M365ContentExplorer.Read.All | This allows user to read M365ContentExplorer | User |
+| MessageTrace.Read.All | 06ab0d31-7112-476e-a479-66394bec63d6 | MessageTrace.Read.All | MessageTrace.Read.All | Admin |
+| mtproleinfo.read | 6f44fc23-ea08-4666-8329-85597e11bdcd | mtproleinfo.read | This allows user to read MtpRoleInfo | User |
+| Purview.DataAccess.All | 739f66f6-655e-48e4-b5bd-2bbeb6077954 | Purview.DataAccess.All | Purview.DataAccess.All | Admin |
+| QuarantinedMessage.Read.All | 3e4e080e-55db-4fa9-8d68-0d9199d4c792 | QuarantinedMessage.Read.All | QuarantinedMessage.Read.All | Admin |
+| RbacAccessCheck.read | 384a8502-84c5-41d9-a875-7834b77c8005 | RbacAccessCheck.read | This Allows User to read the Rbac Roles | User |
+| RbacTenantStatus.Read | edfd2d1c-b4b5-4b83-b5e8-c38594e49c26 | RbacTenantStatus.Read | RbacTenantStatus.Read | Admin |
+| RbacTenantStatus.Write | 4e26c42d-fab0-4daa-9ea6-d860a28aa7d0 | RbacTenantStatus.Write | RbacTenantStatus.Write | Admin |
+| TenantLicenseStatus.Read.All | 27787a44-0423-4f0d-a417-1276c93397fb | TenantLicenseStatus.Read.All | TenantLicenseStatus.Read.All | Admin |
 

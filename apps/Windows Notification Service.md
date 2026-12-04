@@ -17,7 +17,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| wns.connect | 2b0781fd-fd34-4a97-a950-a510bf11993e | Connect your device to Windows Notification Service | Allows the app to connect to Windows Notification Service, and receive notifications for this app or device. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| wns.connect | 2b0781fd-fd34-4a97-a950-a510bf11993e | Connect your device to Windows Notification Service | Allows the app to connect to Windows Notification Service, and receive notifications for this app or device. | Admin |
 

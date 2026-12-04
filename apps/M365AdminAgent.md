@@ -18,8 +18,8 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| access_as_user | d31a9af4-7a93-45c0-9cc9-dc3c426e6651 | Access the bot as the user | Allows Teams to call the bot web service as the current user |
-| self.all | 59bbb459-8323-4a47-ad49-fdf7e6dee0a6 | self.all |  Allow this app to authorize against itself |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| access_as_user | d31a9af4-7a93-45c0-9cc9-dc3c426e6651 | Access the bot as the user | Allows Teams to call the bot web service as the current user | User |
+| self.all | 59bbb459-8323-4a47-ad49-fdf7e6dee0a6 | self.all |  Allow this app to authorize against itself | User |
 

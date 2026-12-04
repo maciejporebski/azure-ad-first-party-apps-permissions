@@ -15,7 +15,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| OutlookService.AccessAsUser.All | 7979adda-0360-4d7d-8f80-d594ec574035 | User.Read | This allows to read user profile. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| OutlookService.AccessAsUser.All | 7979adda-0360-4d7d-8f80-d594ec574035 | User.Read | This allows to read user profile. | User |
 

@@ -18,8 +18,8 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| rtt.read | 0167d9c5-bb77-4791-b5f9-15bc46a3ad00 | rtt.read | this allow user to read rtt |
-| VaacUdpRegistration.ReadWrite.All | c0163c46-1d1a-4c6d-86af-6d4dbad23117 | Read and write VAAC UDP registration. | Allows the app to read and update  VAAC UDP registration. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| rtt.read | 0167d9c5-bb77-4791-b5f9-15bc46a3ad00 | rtt.read | this allow user to read rtt | Admin |
+| VaacUdpRegistration.ReadWrite.All | c0163c46-1d1a-4c6d-86af-6d4dbad23117 | Read and write VAAC UDP registration. | Allows the app to read and update  VAAC UDP registration. | User |
 

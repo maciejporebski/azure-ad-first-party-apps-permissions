@@ -15,7 +15,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| PSH.BasicAuth.SignOn | 0d018b64-5344-4335-89f9-2814e4f9d886 | PSH.BasicAuth.SignOn | Allows the app to have the same access to mailboxes as the signed-in user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| PSH.BasicAuth.SignOn | 0d018b64-5344-4335-89f9-2814e4f9d886 | PSH.BasicAuth.SignOn | Allows the app to have the same access to mailboxes as the signed-in user. | User |
 

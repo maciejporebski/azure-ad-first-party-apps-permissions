@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | 5c9d6e0e-0f69-4535-848c-a8f9585a3dc6 | Access Dynamics Data Integration | Allow the application to access Dynamics Data Integration on behalf of the signed-in user |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | 5c9d6e0e-0f69-4535-848c-a8f9585a3dc6 | Access Dynamics Data Integration | Allow the application to access Dynamics Data Integration on behalf of the signed-in user | User |
 

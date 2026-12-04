@@ -15,7 +15,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| mixedreality.signin | b0c501aa-3640-456a-961e-7c302c78bc91 | mixedreality.signin | This allows users to sign in to Spatial Maps |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| mixedreality.signin | b0c501aa-3640-456a-961e-7c302c78bc91 | mixedreality.signin | This allows users to sign in to Spatial Maps | User |
 

@@ -25,7 +25,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| ActionPackage.ReadWrite.All | 1cf92f38-2850-4dbf-8f1d-fadd7532d7b7 | ActionPackage.ReadWrite.All | This permission is required to create Action Packages |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| ActionPackage.ReadWrite.All | 1cf92f38-2850-4dbf-8f1d-fadd7532d7b7 | ActionPackage.ReadWrite.All | This permission is required to create Action Packages | User |
 

@@ -19,7 +19,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| TopicSuggestion-Internal.ReadWrite | e6d57537-d278-4cb8-9f1d-19e173bcf4eb | TopicSuggestion-Internal.ReadWrite | Allow clients to read topic suggestions and update their status |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| TopicSuggestion-Internal.ReadWrite | e6d57537-d278-4cb8-9f1d-19e173bcf4eb | TopicSuggestion-Internal.ReadWrite | Allow clients to read topic suggestions and update their status | User |
 

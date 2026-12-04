@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Assets.ReadWrite.All | 703f6192-642a-4e6b-8f6b-0820e6127784 | Read or Write all assets | this allows admin to view or assign asset |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Assets.ReadWrite.All | 703f6192-642a-4e6b-8f6b-0820e6127784 | Read or Write all assets | this allows admin to view or assign asset | Admin |
 

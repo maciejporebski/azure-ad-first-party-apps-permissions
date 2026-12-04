@@ -25,8 +25,8 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Assets.Read | 30000000-aaaa-bbbb-cccc-100000000002 | Assets.Read | Allows user to view purchased products and subscriptions |
-| user_impersonation | 56cee9a4-2b49-4d48-a5c1-b26a2e48aada | Access Windows Store for Business | Allow the application to access Windows Store for Business on behalf of the signed-in user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Assets.Read | 30000000-aaaa-bbbb-cccc-100000000002 | Assets.Read | Allows user to view purchased products and subscriptions | User |
+| user_impersonation | 56cee9a4-2b49-4d48-a5c1-b26a2e48aada | Access Windows Store for Business | Allow the application to access Windows Store for Business on behalf of the signed-in user. | User |
 

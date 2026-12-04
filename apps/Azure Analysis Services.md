@@ -15,7 +15,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Model.ReadWrite.All | 59ef67ea-d35f-4c6d-b1ce-95468f134ccb | Read and Write all Models | The app can view and write to all models for the signed in user and models that the user has access to. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Model.ReadWrite.All | 59ef67ea-d35f-4c6d-b1ce-95468f134ccb | Read and Write all Models | The app can view and write to all models for the signed in user and models that the user has access to. | User |
 

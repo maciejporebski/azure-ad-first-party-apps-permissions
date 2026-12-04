@@ -451,7 +451,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| SPHome | 47d9c114-7cc8-47c6-9e62-4c5955b05905 | SPHome | Access to SPHome api |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| SPHome | 47d9c114-7cc8-47c6-9e62-4c5955b05905 | SPHome | Access to SPHome api | User |
 

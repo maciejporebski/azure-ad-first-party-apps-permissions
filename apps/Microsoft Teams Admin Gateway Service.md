@@ -17,8 +17,8 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| microsoftteamsadmingatewayservice.read | 82a867c2-d419-4a39-8f7e-9fb20308559b | microsoftteamsadmingatewayservice.read | gives read access to Teams Admin Gateway Service |
-| microsoftteamsadmingatewayservice.readwrite | 4c2ccd32-715b-4c64-868d-02f09529f08c | MicrosoftTeamsAdminGatewayService.ReadWrite | gives read-write access to Teams Admin Gateway Service |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| microsoftteamsadmingatewayservice.read | 82a867c2-d419-4a39-8f7e-9fb20308559b | microsoftteamsadmingatewayservice.read | gives read access to Teams Admin Gateway Service | Admin |
+| microsoftteamsadmingatewayservice.readwrite | 4c2ccd32-715b-4c64-868d-02f09529f08c | MicrosoftTeamsAdminGatewayService.ReadWrite | gives read-write access to Teams Admin Gateway Service | Admin |
 

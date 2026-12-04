@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| ChatThread.ReadWrite | 8c87a858-814d-4cae-8545-98fb862b6c1e | ChatThread.ReadWrite | This allows to do Read Write on Chat Thread |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| ChatThread.ReadWrite | 8c87a858-814d-4cae-8545-98fb862b6c1e | ChatThread.ReadWrite | This allows to do Read Write on Chat Thread | User |
 

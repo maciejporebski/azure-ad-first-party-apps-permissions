@@ -15,7 +15,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Operations.Execute.All | bff625ee-1ecf-4b46-b7fd-57083e6f3fd7 | Execute all operations of Work IQ Teams MCP connector | Grants access to execute all operations of Work IQ Teams MCP connector |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Operations.Execute.All | bff625ee-1ecf-4b46-b7fd-57083e6f3fd7 | Execute all operations of Work IQ Teams MCP connector | Grants access to execute all operations of Work IQ Teams MCP connector | User |
 

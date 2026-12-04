@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | 1c3162b4-de12-4eb3-b521-088e4e2d6915 | Access Azure Maps | Allow the application to access Azure Maps on behalf of the signed-in user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | 1c3162b4-de12-4eb3-b521-088e4e2d6915 | Access Azure Maps | Allow the application to access Azure Maps on behalf of the signed-in user. | User |
 

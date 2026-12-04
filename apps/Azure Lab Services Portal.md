@@ -19,7 +19,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| access_as_user | 6c94cf9e-91bf-401e-ac28-4d226d44f58c | access_as_user | Allows users to access Azure Lab Services resources. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| access_as_user | 6c94cf9e-91bf-401e-ac28-4d226d44f58c | access_as_user | Allows users to access Azure Lab Services resources. | User |
 

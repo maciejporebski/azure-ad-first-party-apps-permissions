@@ -15,7 +15,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| CommercePricingAPIs.Access | a7558686-77a5-4d0c-8563-d803e81c784c | Access Commerce Pricing APIs on behalf of the signed-in user | Allows the calling app to invoke Commerce Pricing APIs as the signed-in user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| CommercePricingAPIs.Access | a7558686-77a5-4d0c-8563-d803e81c784c | Access Commerce Pricing APIs on behalf of the signed-in user | Allows the calling app to invoke Commerce Pricing APIs as the signed-in user. | User |
 

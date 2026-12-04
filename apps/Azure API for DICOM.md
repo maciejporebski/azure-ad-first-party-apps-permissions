@@ -17,7 +17,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Dicom.ReadWrite | e69ab058-b8ae-4c0f-b687-5d97888ddccb | Read and write DICOM | Allows application to read and write DICOM resources. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Dicom.ReadWrite | e69ab058-b8ae-4c0f-b687-5d97888ddccb | Read and write DICOM | Allows application to read and write DICOM resources. | User |
 

@@ -20,8 +20,8 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| ContentDomain.Read.All | bbee328f-fe32-4251-a58c-9b16f9bf50c8 | ContentDomain.Read.All | Allows the current signed-in user to read Content Domain information. |
-| ContentDomain.ReadWrite | 6662245d-d5f3-42cb-b401-b08c2f424d5f | ContentDomain.ReadWrite | Allows the current signed in user to update the Content Domain information |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| ContentDomain.Read.All | bbee328f-fe32-4251-a58c-9b16f9bf50c8 | ContentDomain.Read.All | Allows the current signed-in user to read Content Domain information. | Admin |
+| ContentDomain.ReadWrite | 6662245d-d5f3-42cb-b401-b08c2f424d5f | ContentDomain.ReadWrite | Allows the current signed in user to update the Content Domain information | Admin |
 

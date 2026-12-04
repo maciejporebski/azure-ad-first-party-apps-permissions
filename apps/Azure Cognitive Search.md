@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | a4165a31-5d9e-4120-bd1e-9d88c66fd3b8 | user_impersonation  | Access Azure Cognitive Search |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | a4165a31-5d9e-4120-bd1e-9d88c66fd3b8 | user_impersonation  | Access Azure Cognitive Search | User |
 

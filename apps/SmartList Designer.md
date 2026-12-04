@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| SmartList.ReadWrite | 4a1be03c-106a-4512-bbc6-3c70af730bb8 | SmartList.ReadWrite | Allows a user to read and write SmartLists via the designer. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| SmartList.ReadWrite | 4a1be03c-106a-4512-bbc6-3c70af730bb8 | SmartList.ReadWrite | Allows a user to read and write SmartLists via the designer. | User |
 

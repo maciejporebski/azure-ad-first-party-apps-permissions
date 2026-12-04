@@ -17,7 +17,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| organizationsettings.readwrite | 9af00aa9-a362-40d2-bb42-7ef349af67d4 | OrganizationSettings.ReadWrite | This allows access to read and write Organization Settings. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| organizationsettings.readwrite | 9af00aa9-a362-40d2-bb42-7ef349af67d4 | OrganizationSettings.ReadWrite | This allows access to read and write Organization Settings. | Admin |
 

@@ -184,7 +184,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | 921df259-ef26-44e6-b99e-69e13226d635 | Have full access to the Skype Remote Powershell Azure services | Allow the application full access to the Skype Remote Powershell Azure services on behalf of the signed-in user |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | 921df259-ef26-44e6-b99e-69e13226d635 | Have full access to the Skype Remote Powershell Azure services | Allow the application full access to the Skype Remote Powershell Azure services on behalf of the signed-in user | User |
 

@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | d5f985b8-5529-49be-926a-58f4a026c488 | Access Azure Event Grid | Allow the application to access Azure Event Grid on behalf of the signed-in user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | d5f985b8-5529-49be-926a-58f4a026c488 | Access Azure Event Grid | Allow the application to access Azure Event Grid on behalf of the signed-in user. | User |
 

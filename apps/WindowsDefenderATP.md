@@ -75,33 +75,33 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| AdvancedQuery.Read | 1fb6e712-1bd9-4184-b1c0-5e71e759196b | Run advanced queries | Allows the app to run advanced queries, that the signed-in user can execute. |
-| Alert.Read | b2069dc0-9fe9-4e6d-9aca-ccf3dd503819 | Read alerts | Allows the app to read any alert that the signed in user can access |
-| Alert.ReadWrite | cbc3b413-21e6-416d-95a4-af87687efbd0 | Read and write alerts | Allows the app to create or update any alert that the signed in user can create or update |
-| File.Read.All | 8fce64a0-67c8-4e39-8f47-cac9ff7e13bb | Read file profiles | Allows the app to read all file profiles on |
-| IntegrationConfiguration.ReadWrite | 7c6f6912-60e9-4fcd-bb2a-c25bc35e8c59 | Read and Write Integration settings | Allows the app to read and modify integration settings between itself and the service |
-| Ip.Read.All | b65a97e8-c8e8-4908-b19a-f654615de1a9 | Read IP address profiles | Allows the app to read all IP address profiles on behalf of the signed-in user |
-| Library.Manage | 5998a3da-2c9b-4bf3-99bd-44c9fe337ad2 | Manage live response library files | Allows the app to manage live response library files on behalf of the signed-in user |
-| Machine.CollectForensics | 5eb7b9dc-cbce-4c7e-9d73-5be248260ae6 | Collect forensics | Allows the app to collect forensics data from a machine on behalf of the signed-in user |
-| Machine.Isolate | 479231ef-3b86-4933-ae6b-1fa84bba9e31 | Isolate machine | Allows the app to isolate a machine on behalf of the signed-in user |
-| Machine.LiveResponse | 25fb0c21-5877-492a-8d0c-e7893a9585cc | Run live response on a specific machine | Allows the app to run live response on a specific machine according to policy on behalf of the signed-in user |
-| Machine.Offboard | 29d1c73a-07f6-495f-b62b-1554a954d0a3 | Offboard machine | Allows the app to offboard a machine from the service on behalf of the signed-in user |
-| Machine.Read | fbd3d33a-b1f5-4573-906c-51b39682fbcf | Read machine information | Allows the app to read machine profiles (including the commands that were sent to each machine), that the signed in user can access |
-| Machine.ReadWrite | f6846c57-9e3c-4a65-81aa-2f5e09ff4f0b | Read and write  machine information | Allows the app to create machine records and to read or update any machine record that the signed-in user can create, read or update. |
-| Machine.RestrictExecution | abddfa88-80bb-4aef-81ff-18cbf29363a9 | Restrict code execution | Allows the app to restrict code execution on a machine according to policy on behalf of the signed-in user |
-| Machine.Scan | b4618115-647e-42a5-bd0d-0ea9878fb376 | Scan machine | Allows the app to scan a machine on behalf of the signed-in user |
-| Machine.StopAndQuarantine | 69e036b7-3f10-4d4c-a85e-82295629eca8 | Stop and quarantine file | Allows the app to restrict code execution on a machine according to policy on behalf of the signed-in user |
-| RemediationTasks.Read | 19956c04-168f-4f44-b471-48c8f50dc0c8 | Read remediation tasks | Allows the app to read remediation tasks that the signed in user can |
-| Score.Read | df4ed126-3a4c-460a-b0fc-67aea84fc332 | Read Threat and Vulnerability Management score | Allows the app to read Threat and Vulnerability Management score on behalf of the signed-in user |
-| SecurityBaselinesAssessment.Read | d42e2aa1-a664-43a9-b7c6-2766d44a6687 | Read security baselines assessment information | Allows the app to read security baselines assessment information |
-| SecurityConfiguration.Read | 4ac83e46-552f-4948-91c2-f7eaff971018 | Read security configurations | Allows the app to read security configurations that the signed in user can access |
-| SecurityConfiguration.ReadWrite | bfc81a3a-4f6d-4bfe-b945-d7fe6747d2a0 | Read and write security configurations | Allows the app to read and write security configurations that the signed in user can manage |
-| SecurityRecommendation.Read | 1ab96238-1253-4059-a32f-4087f20ed65d | Read Threat and Vulnerability Management security recommendations | Allows the app to read Threat and Vulnerability Management security recommendations on behalf of the signed-in user |
-| Software.Read | 5f216ada-3f51-4a22-ace5-06b198328476 | Read Threat and Vulnerability Management software information | Allows the app to read Threat and Vulnerability Management software information on behalf of the signed-in user |
-| Ti.ReadWrite | 650ff1f9-dd5f-48ee-8c58-7beef332c818 | Read and write IOCs | Allows the app to create IOCs and to read or update IOCs it created, on behalf of the signed-in user |
-| Url.Read.All | 42b4777c-6196-49ad-9cfc-207e73f2eb61 | Read URL profiles | Allows the app to read all URL profiles on behalf of the signed-in user |
-| User.Read.All | ffd6563e-842b-4cfc-b349-06006e0473a3 | Read user profiles | Allows the app to read all user profiles on behalf of the signed-in user |
-| Vulnerability.Read | 63a677ce-818c-4409-9d12-5c6d2e2a6bfe | Read Threat and Vulnerability Management vulnerability information | Allows the app to read Threat and Vulnerability Management vulnerability information on behalf of the signed-in user |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| AdvancedQuery.Read | 1fb6e712-1bd9-4184-b1c0-5e71e759196b | Run advanced queries | Allows the app to run advanced queries, that the signed-in user can execute. | Admin |
+| Alert.Read | b2069dc0-9fe9-4e6d-9aca-ccf3dd503819 | Read alerts | Allows the app to read any alert that the signed in user can access | Admin |
+| Alert.ReadWrite | cbc3b413-21e6-416d-95a4-af87687efbd0 | Read and write alerts | Allows the app to create or update any alert that the signed in user can create or update | Admin |
+| File.Read.All | 8fce64a0-67c8-4e39-8f47-cac9ff7e13bb | Read file profiles | Allows the app to read all file profiles on | Admin |
+| IntegrationConfiguration.ReadWrite | 7c6f6912-60e9-4fcd-bb2a-c25bc35e8c59 | Read and Write Integration settings | Allows the app to read and modify integration settings between itself and the service | Admin |
+| Ip.Read.All | b65a97e8-c8e8-4908-b19a-f654615de1a9 | Read IP address profiles | Allows the app to read all IP address profiles on behalf of the signed-in user | Admin |
+| Library.Manage | 5998a3da-2c9b-4bf3-99bd-44c9fe337ad2 | Manage live response library files | Allows the app to manage live response library files on behalf of the signed-in user | Admin |
+| Machine.CollectForensics | 5eb7b9dc-cbce-4c7e-9d73-5be248260ae6 | Collect forensics | Allows the app to collect forensics data from a machine on behalf of the signed-in user | Admin |
+| Machine.Isolate | 479231ef-3b86-4933-ae6b-1fa84bba9e31 | Isolate machine | Allows the app to isolate a machine on behalf of the signed-in user | Admin |
+| Machine.LiveResponse | 25fb0c21-5877-492a-8d0c-e7893a9585cc | Run live response on a specific machine | Allows the app to run live response on a specific machine according to policy on behalf of the signed-in user | Admin |
+| Machine.Offboard | 29d1c73a-07f6-495f-b62b-1554a954d0a3 | Offboard machine | Allows the app to offboard a machine from the service on behalf of the signed-in user | Admin |
+| Machine.Read | fbd3d33a-b1f5-4573-906c-51b39682fbcf | Read machine information | Allows the app to read machine profiles (including the commands that were sent to each machine), that the signed in user can access | Admin |
+| Machine.ReadWrite | f6846c57-9e3c-4a65-81aa-2f5e09ff4f0b | Read and write  machine information | Allows the app to create machine records and to read or update any machine record that the signed-in user can create, read or update. | Admin |
+| Machine.RestrictExecution | abddfa88-80bb-4aef-81ff-18cbf29363a9 | Restrict code execution | Allows the app to restrict code execution on a machine according to policy on behalf of the signed-in user | Admin |
+| Machine.Scan | b4618115-647e-42a5-bd0d-0ea9878fb376 | Scan machine | Allows the app to scan a machine on behalf of the signed-in user | Admin |
+| Machine.StopAndQuarantine | 69e036b7-3f10-4d4c-a85e-82295629eca8 | Stop and quarantine file | Allows the app to restrict code execution on a machine according to policy on behalf of the signed-in user | Admin |
+| RemediationTasks.Read | 19956c04-168f-4f44-b471-48c8f50dc0c8 | Read remediation tasks | Allows the app to read remediation tasks that the signed in user can | Admin |
+| Score.Read | df4ed126-3a4c-460a-b0fc-67aea84fc332 | Read Threat and Vulnerability Management score | Allows the app to read Threat and Vulnerability Management score on behalf of the signed-in user | Admin |
+| SecurityBaselinesAssessment.Read | d42e2aa1-a664-43a9-b7c6-2766d44a6687 | Read security baselines assessment information | Allows the app to read security baselines assessment information | Admin |
+| SecurityConfiguration.Read | 4ac83e46-552f-4948-91c2-f7eaff971018 | Read security configurations | Allows the app to read security configurations that the signed in user can access | Admin |
+| SecurityConfiguration.ReadWrite | bfc81a3a-4f6d-4bfe-b945-d7fe6747d2a0 | Read and write security configurations | Allows the app to read and write security configurations that the signed in user can manage | Admin |
+| SecurityRecommendation.Read | 1ab96238-1253-4059-a32f-4087f20ed65d | Read Threat and Vulnerability Management security recommendations | Allows the app to read Threat and Vulnerability Management security recommendations on behalf of the signed-in user | Admin |
+| Software.Read | 5f216ada-3f51-4a22-ace5-06b198328476 | Read Threat and Vulnerability Management software information | Allows the app to read Threat and Vulnerability Management software information on behalf of the signed-in user | Admin |
+| Ti.ReadWrite | 650ff1f9-dd5f-48ee-8c58-7beef332c818 | Read and write IOCs | Allows the app to create IOCs and to read or update IOCs it created, on behalf of the signed-in user | Admin |
+| Url.Read.All | 42b4777c-6196-49ad-9cfc-207e73f2eb61 | Read URL profiles | Allows the app to read all URL profiles on behalf of the signed-in user | Admin |
+| User.Read.All | ffd6563e-842b-4cfc-b349-06006e0473a3 | Read user profiles | Allows the app to read all user profiles on behalf of the signed-in user | Admin |
+| Vulnerability.Read | 63a677ce-818c-4409-9d12-5c6d2e2a6bfe | Read Threat and Vulnerability Management vulnerability information | Allows the app to read Threat and Vulnerability Management vulnerability information on behalf of the signed-in user | Admin |
 

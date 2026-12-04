@@ -30,7 +30,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Data.Read | e8dac03d-d467-4a7e-9293-9cca7df08b31 | Read Log Analytics data as user | Allow this application to access Log Analytics data on behalf of the user |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Data.Read | e8dac03d-d467-4a7e-9293-9cca7df08b31 | Read Log Analytics data as user | Allow this application to access Log Analytics data on behalf of the user | User |
 

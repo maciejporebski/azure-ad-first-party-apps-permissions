@@ -23,10 +23,10 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| PoolUsage-Internal.Read | 1624fa25-b12d-425c-94fb-31373f8c8dbb | PoolUsage-Internal.Read | This allows app to read pool usage report on behalf of the signed-in user. |
-| TelehealthSettings-Internal.Read | cb8e40c2-6c4e-4c1a-9daa-de5fd3ea194c | TelehealthSettings-Internal.Read | This allows app to read telehealth settings on behalf of the signed-in user. |
-| TelehealthSettings-Internal.ReadWrite | 4e7ad296-9d44-4f6d-9a8e-07f7b7ef3dab | TelehealthSettings-Internal.ReadWrite | This allows app to read and write telehealth settings on behalf of the signed-in user. |
-| VirtualVisitAnalytics-Internal.Read | ac84805c-5585-464e-8b56-032d142b4949 | VirtualVisitAnalytics-Internal.Read | This allow application to get virtual visits analytics data on behalf of the signed in user |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| PoolUsage-Internal.Read | 1624fa25-b12d-425c-94fb-31373f8c8dbb | PoolUsage-Internal.Read | This allows app to read pool usage report on behalf of the signed-in user. | User |
+| TelehealthSettings-Internal.Read | cb8e40c2-6c4e-4c1a-9daa-de5fd3ea194c | TelehealthSettings-Internal.Read | This allows app to read telehealth settings on behalf of the signed-in user. | Admin |
+| TelehealthSettings-Internal.ReadWrite | 4e7ad296-9d44-4f6d-9a8e-07f7b7ef3dab | TelehealthSettings-Internal.ReadWrite | This allows app to read and write telehealth settings on behalf of the signed-in user. | Admin |
+| VirtualVisitAnalytics-Internal.Read | ac84805c-5585-464e-8b56-032d142b4949 | VirtualVisitAnalytics-Internal.Read | This allow application to get virtual visits analytics data on behalf of the signed in user | User |
 

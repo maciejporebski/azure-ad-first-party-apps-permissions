@@ -20,7 +20,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| LicenseManager.AccessAsUser | fc946a4f-bc4d-413b-a090-b2c86113ec4f | LicenseManager.AccessAsUser | Access the M365 License Manager service as the signed-in user |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| LicenseManager.AccessAsUser | fc946a4f-bc4d-413b-a090-b2c86113ec4f | LicenseManager.AccessAsUser | Access the M365 License Manager service as the signed-in user | User |
 

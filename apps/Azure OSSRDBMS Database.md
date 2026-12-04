@@ -17,7 +17,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | cef99a3a-4cd3-4408-8143-4375d1e38a17 | Access OSSRDBMS services | Access OSSRDBMS services as a user |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | cef99a3a-4cd3-4408-8143-4375d1e38a17 | Access OSSRDBMS services | Access OSSRDBMS services as a user | User |
 

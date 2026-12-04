@@ -17,7 +17,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | cee1c397-1c76-4b11-8c2a-6fdfc988fdfc | Allow Access to Dynamics 365 Portal Service | Allow Application to Dynamics 365 Portal Service on behalf of the user |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | cee1c397-1c76-4b11-8c2a-6fdfc988fdfc | Allow Access to Dynamics 365 Portal Service | Allow Application to Dynamics 365 Portal Service on behalf of the user | User |
 

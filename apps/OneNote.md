@@ -24,12 +24,12 @@ The app cannot access notes under password-protected sections. |
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Notes.Create | ab111d9c-370c-4905-a23f-788795f510dc | Create pages in OneNote notebooks | Allow the application to view the titles of OneNote notebooks and sections and create new pages on behalf of the signed-in user. |
-| Notes.Read | 47eb48ff-1c59-42e3-9634-b5c6e17a0a4b | View OneNote notebooks | Allow the application to view the contents of OneNote notebooks and sections on behalf of the signed-in user. It cannot view password protected sections. |
-| Notes.Read.All | 93d1f902-06e8-4c6f-8894-1eab0283b521 | View OneNote notebooks in your organization | Allow the application to view the contents of all OneNote notebooks and sections that the signed-in user has access to. It cannot view password protected sections. |
-| Notes.ReadWrite | 7edff6c9-f308-4b8b-9a6d-847e041e880a | View and modify OneNote notebooks | Allow the application to view the titles of OneNote notebooks and sections; view all pages; modify all pages and create new pages on behalf of the signed-in user. It cannot access password protected sections. |
-| Notes.ReadWrite.All | f554dcfe-c273-4d79-9354-4f18f8464b3e | View and modify OneNote notebooks in your organization | Allow the application to view and modify the contents of all OneNote notebooks and sections that the signed-in user has access to. It cannot access password protected sections. |
-| Notes.ReadWrite.CreatedByApp | c1c07f53-0865-4ba2-8ca8-36d29aba66f9 | Application-only OneNote notebook access | Allow the application to view the titles of OneNote notebooks and sections; create new pages; view and modify only pages created by the application on behalf of the signed-in user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Notes.Create | ab111d9c-370c-4905-a23f-788795f510dc | Create pages in OneNote notebooks | Allow the application to view the titles of OneNote notebooks and sections and create new pages on behalf of the signed-in user. | User |
+| Notes.Read | 47eb48ff-1c59-42e3-9634-b5c6e17a0a4b | View OneNote notebooks | Allow the application to view the contents of OneNote notebooks and sections on behalf of the signed-in user. It cannot view password protected sections. | User |
+| Notes.Read.All | 93d1f902-06e8-4c6f-8894-1eab0283b521 | View OneNote notebooks in your organization | Allow the application to view the contents of all OneNote notebooks and sections that the signed-in user has access to. It cannot view password protected sections. | User |
+| Notes.ReadWrite | 7edff6c9-f308-4b8b-9a6d-847e041e880a | View and modify OneNote notebooks | Allow the application to view the titles of OneNote notebooks and sections; view all pages; modify all pages and create new pages on behalf of the signed-in user. It cannot access password protected sections. | User |
+| Notes.ReadWrite.All | f554dcfe-c273-4d79-9354-4f18f8464b3e | View and modify OneNote notebooks in your organization | Allow the application to view and modify the contents of all OneNote notebooks and sections that the signed-in user has access to. It cannot access password protected sections. | User |
+| Notes.ReadWrite.CreatedByApp | c1c07f53-0865-4ba2-8ca8-36d29aba66f9 | Application-only OneNote notebook access | Allow the application to view the titles of OneNote notebooks and sections; create new pages; view and modify only pages created by the application on behalf of the signed-in user. | User |
 

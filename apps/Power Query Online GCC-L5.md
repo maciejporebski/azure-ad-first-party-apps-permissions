@@ -17,7 +17,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | 93085f45-7f4c-4391-a510-61d105b6c8e2 | Access Power Query Online | Allow the application to access Power Query Online on behalf of the signed-in user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | 93085f45-7f4c-4391-a510-61d105b6c8e2 | Access Power Query Online | Allow the application to access Power Query Online on behalf of the signed-in user. | User |
 

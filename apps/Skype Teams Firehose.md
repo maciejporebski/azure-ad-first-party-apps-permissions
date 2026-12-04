@@ -19,7 +19,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| notification_read | 91d6f071-cbcb-48b9-baba-557f0f1f41aa | notification.read | read notifications |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| notification_read | 91d6f071-cbcb-48b9-baba-557f0f1f41aa | notification.read | read notifications | User |
 

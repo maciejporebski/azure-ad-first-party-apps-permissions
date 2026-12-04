@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Dynamics.Read.All | 7a7538b8-224d-4242-a4d7-7efd9d90585b | Read dynamics results | Allows the app to read dynamics results in Microsoft search in Bing results |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Dynamics.Read.All | 7a7538b8-224d-4242-a4d7-7efd9d90585b | Read dynamics results | Allows the app to read dynamics results in Microsoft search in Bing results | Admin |
 

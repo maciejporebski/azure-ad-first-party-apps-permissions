@@ -19,7 +19,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | c39ef2d1-04ce-46dc-8b5f-e9a5c60f0fc9 | Access Azure SQL DB and Data Warehouse | Access Azure SQL DB and Data Warehouse |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | c39ef2d1-04ce-46dc-8b5f-e9a5c60f0fc9 | Access Azure SQL DB and Data Warehouse | Access Azure SQL DB and Data Warehouse | User |
 

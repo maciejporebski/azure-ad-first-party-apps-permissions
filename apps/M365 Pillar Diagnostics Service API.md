@@ -29,7 +29,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Diagnostic.Execute.All | 16e837d6-5465-4b51-a4b0-8c9d17b34fa3 | Diagnostic.Execute.All | Grants a user access to execute diagnostics |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Diagnostic.Execute.All | 16e837d6-5465-4b51-a4b0-8c9d17b34fa3 | Diagnostic.Execute.All | Grants a user access to execute diagnostics | User |
 

@@ -15,7 +15,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| EACPortal.UXInfo.Read | 621d4771-2323-4943-8ff9-bbbf01e7bc52 | Read EAC Portal UX information for all users | Allows the app to read EAC Portal UX information for all users in your organization on your behalf. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| EACPortal.UXInfo.Read | 621d4771-2323-4943-8ff9-bbbf01e7bc52 | Read EAC Portal UX information for all users | Allows the app to read EAC Portal UX information for all users in your organization on your behalf. | User |
 

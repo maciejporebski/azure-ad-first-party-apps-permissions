@@ -17,7 +17,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | 546e6d41-31bd-4cc1-976a-2be4eb91f35e | Access CPG Prod Services | Access CPG Prod Service as a user |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | 546e6d41-31bd-4cc1-976a-2be4eb91f35e | Access CPG Prod Services | Access CPG Prod Service as a user | User |
 

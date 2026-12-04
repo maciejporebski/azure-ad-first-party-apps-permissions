@@ -18,7 +18,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| CommComplianceApp-Internal.ReadWrite | b21e1e9e-426b-4c59-82d2-9d671821bcca | CommComplianceApp-Internal.ReadWrite | allows to call commscompliance service |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| CommComplianceApp-Internal.ReadWrite | b21e1e9e-426b-4c59-82d2-9d671821bcca | CommComplianceApp-Internal.ReadWrite | allows to call commscompliance service | User |
 

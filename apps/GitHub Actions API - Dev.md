@@ -15,7 +15,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| all | 7d629d98-6745-4e03-9746-38b92a12ccda | All | Allow acces to all service capabilities |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| all | 7d629d98-6745-4e03-9746-38b92a12ccda | All | Allow acces to all service capabilities | User |
 

@@ -31,7 +31,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| get_data_warehouse | d603c21a-d512-4b5a-b552-c233ebbeaf2e | Get data warehouse information from Microsoft Intune | Grants access to the Intune data warehouse API |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| get_data_warehouse | d603c21a-d512-4b5a-b552-c233ebbeaf2e | Get data warehouse information from Microsoft Intune | Grants access to the Intune data warehouse API | User |
 

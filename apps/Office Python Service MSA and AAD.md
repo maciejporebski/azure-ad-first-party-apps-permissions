@@ -16,8 +16,8 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Service.Administration | 1290c14a-e39b-442e-b5f8-d01031c66fa2 | Service.Administration | Allows admin users to perform administrative tasks for Office Python Service. |
-| Service.Functionality | 3c301e74-f6d4-4a7a-96a7-fc8bf3e03e42 | Service.Functionality | Allows access to the Office Python Service. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Service.Administration | 1290c14a-e39b-442e-b5f8-d01031c66fa2 | Service.Administration | Allows admin users to perform administrative tasks for Office Python Service. | User |
+| Service.Functionality | 3c301e74-f6d4-4a7a-96a7-fc8bf3e03e42 | Service.Functionality | Allows access to the Office Python Service. | User |
 

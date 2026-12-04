@@ -15,7 +15,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Conversations.Access | 1a8d204a-10fb-4da1-a303-17497f914fbc | Access Sherlock Conversations API as organization users | Allows the application to access Sherlock Conversations API acting as users in the organization. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Conversations.Access | 1a8d204a-10fb-4da1-a303-17497f914fbc | Access Sherlock Conversations API as organization users | Allows the application to access Sherlock Conversations API acting as users in the organization. | User |
 

@@ -20,8 +20,8 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Assist.All | 7f4267a9-db7c-4f04-9302-63f5344c62c6 | Assist.All | allow access to all of assist api |
-| BusinessAssist.Access | f29546b5-6166-470f-9dba-6464f1e03f86 | BusinessAssist.Access | Allow the user to access Microsoft 365 business assist APIs |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Assist.All | 7f4267a9-db7c-4f04-9302-63f5344c62c6 | Assist.All | allow access to all of assist api | Admin |
+| BusinessAssist.Access | f29546b5-6166-470f-9dba-6464f1e03f86 | BusinessAssist.Access | Allow the user to access Microsoft 365 business assist APIs | User |
 

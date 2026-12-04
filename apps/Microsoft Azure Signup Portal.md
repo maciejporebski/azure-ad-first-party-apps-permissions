@@ -17,7 +17,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| azuregrowth.api.signup | df5e5f31-cc73-4a31-9291-89348976337e | Azure Growth Signup | Allows the application to access Azure Growth Signup APIs acting as signed-in users |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| azuregrowth.api.signup | df5e5f31-cc73-4a31-9291-89348976337e | Azure Growth Signup | Allows the application to access Azure Growth Signup APIs acting as signed-in users | User |
 

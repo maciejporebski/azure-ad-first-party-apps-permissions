@@ -32,7 +32,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | c9c9a04d-3b66-4ca8-a00c-fca953e2afd3 | Create and access protected content for users | Allow the application to use Azure Rights Management |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | c9c9a04d-3b66-4ca8-a00c-fca953e2afd3 | Create and access protected content for users | Allow the application to use Azure Rights Management | User |
 

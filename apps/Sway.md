@@ -18,7 +18,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Sways.ReadWrite | 9e24c11e-3043-4e1f-bf19-c9560ef9a969 | Read and write user sways | Allows the app to create, read, update, and delete sways and content within those sways on behalf of the signed-in user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Sways.ReadWrite | 9e24c11e-3043-4e1f-bf19-c9560ef9a969 | Read and write user sways | Allows the app to create, read, update, and delete sways and content within those sways on behalf of the signed-in user. | User |
 

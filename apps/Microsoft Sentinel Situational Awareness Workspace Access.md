@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| UserImpersonation | be810c4b-8598-4528-a3e3-1736473d6bf8 | Situational Awareness User Impersonation | Allow the app to access Log Analytics on behalf of the signed-in user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| UserImpersonation | be810c4b-8598-4528-a3e3-1736473d6bf8 | Situational Awareness User Impersonation | Allow the app to access Log Analytics on behalf of the signed-in user. | User |
 

@@ -24,16 +24,16 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
 | Contacts.ReadWrite | 5bdeff8b-73d9-4b8a-9e9b-d44c6105f9b4 | Read/write Skype user contacts and groups | Allows the app to read and write Skype user contacts and groups
- |
+ | User |
 | Conversations.Initiate | 44e84b5a-52a3-4b41-975c-6c960414004a | Initiate conversations and join meetings | Allows the app to initiate instant messages, audio, video, and desktop sharing conversations; and join meetings on-behalf of the signed-in user
- |
+ | User |
 | Conversations.Receive | 4d48dea7-b534-4bca-9d76-5f8a7a8edae8 | Receive conversation invites (preview) | Allows the app to receive instant messages, audio, video, and desktop sharing invitations on-behalf of the signed-in user
- |
+ | User |
 | Meetings.ReadWrite | d0c8f2ea-8f80-4289-8e78-4bc821cde1bc | Create Skype Meetings | Allows the app to create Skype meetings on-behalf of the signed-in user
- |
+ | User |
 | User.ReadWrite | 208afe8f-9dfa-4f72-a755-6b810d61f42f | Read/write Skype user information (preview) | Allows the app to read and update presence, photo, location, note, call forwarding settings of the signed-in user
- |
+ | User |
 

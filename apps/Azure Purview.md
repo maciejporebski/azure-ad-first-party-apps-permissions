@@ -20,7 +20,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Purview.DelegatedAccess | 817468d0-81dd-4cb5-94ac-07ca133fbbf6 | Purview Delegated API Access | Allows the application to call Purview APIs on behalf of a user |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Purview.DelegatedAccess | 817468d0-81dd-4cb5-94ac-07ca133fbbf6 | Purview Delegated API Access | Allows the application to call Purview APIs on behalf of a user | User |
 

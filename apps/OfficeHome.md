@@ -26,9 +26,9 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| M365Copilot.Read.All | 9d578ee9-8845-4fe4-aa88-6d1b98e630fe | Access for the Microsoft 365 Copilot App Service | Allows the Microsoft 365 Copilot App Service to read user and organizational data |
-| MDCPP.ALL | 84209b7a-870e-4100-a31f-9cb8073c7616 | Read user's WXP/document files on your behalf. | Allows the app to read your WXP documents/files on your behalf. |
-| OfficeHome.All | ba98c014-cdc1-4cf9-b9ea-d248f8154ba5 | OfficeHome.All | Default access for OfficeHome. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| M365Copilot.Read.All | 9d578ee9-8845-4fe4-aa88-6d1b98e630fe | Access for the Microsoft 365 Copilot App Service | Allows the Microsoft 365 Copilot App Service to read user and organizational data | Admin |
+| MDCPP.ALL | 84209b7a-870e-4100-a31f-9cb8073c7616 | Read user's WXP/document files on your behalf. | Allows the app to read your WXP documents/files on your behalf. | Admin |
+| OfficeHome.All | ba98c014-cdc1-4cf9-b9ea-d248f8154ba5 | OfficeHome.All | Default access for OfficeHome. | Admin |
 

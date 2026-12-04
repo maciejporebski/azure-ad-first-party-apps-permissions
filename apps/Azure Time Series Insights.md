@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | a3a77dfe-67a4-4373-b02a-dfe8485e2248 | Access Azure Time Series Insights service | Allow the application full access to the Azure Time Series Insights service on behalf of the signed-in user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | a3a77dfe-67a4-4373-b02a-dfe8485e2248 | Access Azure Time Series Insights service | Allow the application full access to the Azure Time Series Insights service on behalf of the signed-in user. | User |
 

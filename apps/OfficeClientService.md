@@ -19,7 +19,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | 4003e653-ac3b-43c3-af2c-a49553838842 | user_impersonation | Legacy scope used by Office Client |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | 4003e653-ac3b-43c3-af2c-a49553838842 | user_impersonation | Legacy scope used by Office Client | User |
 

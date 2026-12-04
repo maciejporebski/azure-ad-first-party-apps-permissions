@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| UserWxpAddins.ReadWrite | 1c512e01-2180-4739-a5ca-7f1f22134638 | UserWxpAddins.ReadWrite | to read and write user's WXP addin entitlements |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| UserWxpAddins.ReadWrite | 1c512e01-2180-4739-a5ca-7f1f22134638 | UserWxpAddins.ReadWrite | to read and write user's WXP addin entitlements | User |
 

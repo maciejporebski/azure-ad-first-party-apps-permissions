@@ -19,7 +19,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| access_as_user | 3087f5ab-c04f-41d1-a327-9e28b6889ced | Allows application to access Engage Hub | Allows application to access Engage Hub on the user's behalf |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| access_as_user | 3087f5ab-c04f-41d1-a327-9e28b6889ced | Allows application to access Engage Hub | Allows application to access Engage Hub on the user's behalf | User |
 

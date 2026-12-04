@@ -25,7 +25,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| AdministratorSettings.ReadWrite | 6d8dca19-2089-491d-bb18-4364e6dbaa24 | AdministratorSettings.ReadWrite | This allows MAC admin to fetch and save admin settings |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| AdministratorSettings.ReadWrite | 6d8dca19-2089-491d-bb18-4364e6dbaa24 | AdministratorSettings.ReadWrite | This allows MAC admin to fetch and save admin settings | Admin |
 

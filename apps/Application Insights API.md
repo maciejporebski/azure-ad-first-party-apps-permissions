@@ -30,7 +30,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Data.Read | c6d30a22-009b-43ce-a9e9-3ca625e7a3d4 | Read Application Insights Data as user | Allow this application to access Application Insights data on behalf of the user |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Data.Read | c6d30a22-009b-43ce-a9e9-3ca625e7a3d4 | Read Application Insights Data as user | Allow this application to access Application Insights data on behalf of the user | User |
 

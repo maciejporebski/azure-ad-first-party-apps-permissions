@@ -32,7 +32,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| CustomerKeyTenant-Internal.ReadWrite.All | e85fa438-368f-4c1d-909a-5760a4e045ae | Read or Write Customer Key Encryption Tenant Data | Allows an application to read or write Customer Key Encryption Tenant Data |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| CustomerKeyTenant-Internal.ReadWrite.All | e85fa438-368f-4c1d-909a-5760a4e045ae | Read or Write Customer Key Encryption Tenant Data | Allows an application to read or write Customer Key Encryption Tenant Data | Admin |
 

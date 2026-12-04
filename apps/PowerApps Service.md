@@ -19,7 +19,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| User | 0eb56b90-a7b5-43b5-9402-8137a8083e90 | Access the PowerApps Service API | Accesses all routes in the PowerApps Service API. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| User | 0eb56b90-a7b5-43b5-9402-8137a8083e90 | Access the PowerApps Service API | Accesses all routes in the PowerApps Service API. | User |
 

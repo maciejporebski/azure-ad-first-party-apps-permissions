@@ -17,7 +17,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | d210251d-4053-4044-ba08-3cb30c4cfcdc | Access Azure SignalR Service | Allows the application to access Azure SignalR Service on behalf of the signed-in user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | d210251d-4053-4044-ba08-3cb30c4cfcdc | Access Azure SignalR Service | Allows the application to access Azure SignalR Service on behalf of the signed-in user. | User |
 

@@ -15,7 +15,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| IntuneAADBitLockerRecoveryKey.Read | ecff1a9d-e6bb-4e01-9136-c8825bbfceb3 | Read BitLocker recovery keys | Allows user to view their BitLocker recovery keys |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| IntuneAADBitLockerRecoveryKey.Read | ecff1a9d-e6bb-4e01-9136-c8825bbfceb3 | Read BitLocker recovery keys | Allows user to view their BitLocker recovery keys | User |
 

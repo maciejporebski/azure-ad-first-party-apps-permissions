@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | f53da476-18e3-4152-8e01-aec403e6edc0 | Have full access to the Azure Key Vault service | Allow the application full access to the Azure Key Vault service on behalf of the signed-in user |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | f53da476-18e3-4152-8e01-aec403e6edc0 | Have full access to the Azure Key Vault service | Allow the application full access to the Azure Key Vault service on behalf of the signed-in user | User |
 

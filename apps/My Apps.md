@@ -15,8 +15,8 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| workspace.read | f05e1490-846d-4ed2-abcf-869977a8a09f | workspace.read | This allows users to read workspaces |
-| workspace.write | c1b318ae-a684-4c27-ab24-81350fb6a401 | workspace.write | This allows users to modify workspaces |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| workspace.read | f05e1490-846d-4ed2-abcf-869977a8a09f | workspace.read | This allows users to read workspaces | User |
+| workspace.write | c1b318ae-a684-4c27-ab24-81350fb6a401 | workspace.write | This allows users to modify workspaces | User |
 

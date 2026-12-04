@@ -19,7 +19,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| DeviceManagementManagedApps.ReadWrite | 3c7192af-9629-4473-9276-d35e4e4b36c5 | Read and Write the User's App Management data | Allows the Application to read and write the user's data pertaining to itself in the Intune Mobile Application Management service |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| DeviceManagementManagedApps.ReadWrite | 3c7192af-9629-4473-9276-d35e4e4b36c5 | Read and Write the User's App Management data | Allows the Application to read and write the user's data pertaining to itself in the Intune Mobile Application Management service | Admin |
 

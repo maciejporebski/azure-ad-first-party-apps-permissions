@@ -18,8 +18,8 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Service.Administration | b1dd4874-bcac-4972-93e3-628f6ba3af01 | Service.Administration | Allows admin users to perform administrative tasks for Office Scripts. |
-| Service.Functionality | 4825aa43-557c-45a0-8a85-598538118175 | Service.Functionality | Allows users to perform regular tasks for Office Scripts. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Service.Administration | b1dd4874-bcac-4972-93e3-628f6ba3af01 | Service.Administration | Allows admin users to perform administrative tasks for Office Scripts. | Admin |
+| Service.Functionality | 4825aa43-557c-45a0-8a85-598538118175 | Service.Functionality | Allows users to perform regular tasks for Office Scripts. | User |
 

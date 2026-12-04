@@ -25,7 +25,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| MWaaSDevice.Read | f1b8ecc9-3ae0-410c-b53b-23d0827c5210 | Read MWaaS Details for the device | Allows the caller to determine if this device is a mwaas managed device. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| MWaaSDevice.Read | f1b8ecc9-3ae0-410c-b53b-23d0827c5210 | Read MWaaS Details for the device | Allows the caller to determine if this device is a mwaas managed device. | User |
 

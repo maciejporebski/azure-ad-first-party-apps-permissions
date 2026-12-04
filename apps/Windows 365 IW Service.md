@@ -15,7 +15,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| EndUser.Access | 239969b3-6dfd-4ab3-acd4-820da5d485f2 | EndUser.Access | Grant end user permission to access IW portal. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| EndUser.Access | 239969b3-6dfd-4ab3-acd4-820da5d485f2 | EndUser.Access | Grant end user permission to access IW portal. | Admin |
 

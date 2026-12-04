@@ -18,7 +18,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | 8d2dc28a-7275-409e-a256-85643fe230db | Allow Omnichannel to be a CRM App User | Allows the application to act as a user in CRM |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | 8d2dc28a-7275-409e-a256-85643fe230db | Allow Omnichannel to be a CRM App User | Allows the application to act as a user in CRM | User |
 

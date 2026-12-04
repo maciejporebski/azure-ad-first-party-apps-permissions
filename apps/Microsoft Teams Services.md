@@ -31,10 +31,10 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| apps.read.all | 09be18e9-0ff4-4f30-bb6b-5b92aade000c | Read user apps | This allows to read user apps. |
-| Authorization.ReadWrite | 60b1c89f-1cb7-4c03-886c-60986531eccf | Teams Authorization ReadWrite | Allows user to authorize with Teams |
-| Region.ReadWrite | 6f47731f-d307-453d-a5fb-72c9d98ab40d | Read or write user region | Allows the app to read or write the region for all users in your organization |
-| user_impersonation | fd7bf697-168c-45be-b7ba-e94b3529deff | Have full access to the Skype Teams Service | Allow the application full access to the Skype Teams Service on behalf of the signed-in user |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| apps.read.all | 09be18e9-0ff4-4f30-bb6b-5b92aade000c | Read user apps | This allows to read user apps. | Admin |
+| Authorization.ReadWrite | 60b1c89f-1cb7-4c03-886c-60986531eccf | Teams Authorization ReadWrite | Allows user to authorize with Teams | User |
+| Region.ReadWrite | 6f47731f-d307-453d-a5fb-72c9d98ab40d | Read or write user region | Allows the app to read or write the region for all users in your organization | Admin |
+| user_impersonation | fd7bf697-168c-45be-b7ba-e94b3529deff | Have full access to the Skype Teams Service | Allow the application full access to the Skype Teams Service on behalf of the signed-in user | Admin |
 

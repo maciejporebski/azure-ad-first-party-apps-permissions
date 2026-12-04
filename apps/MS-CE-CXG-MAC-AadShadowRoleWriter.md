@@ -15,7 +15,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| mac.mcapi.shadowrole.write | 4e373ce0-88ae-4727-9253-75e09c9b0e59 | Update MCAPI shadow role | This allows callers to update the MCAPI shadow role in AAD for MAC access. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| mac.mcapi.shadowrole.write | 4e373ce0-88ae-4727-9253-75e09c9b0e59 | Update MCAPI shadow role | This allows callers to update the MCAPI shadow role in AAD for MAC access. | User |
 

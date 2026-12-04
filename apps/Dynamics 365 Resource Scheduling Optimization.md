@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| ResourceSchedulingOptimization | 71aee95c-300c-4e78-81f2-a26028710b1e | Resource Scheduling Optimization components service-to-service communication. | Allows Resource Scheduling Optimization components service-to-service communication. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| ResourceSchedulingOptimization | 71aee95c-300c-4e78-81f2-a26028710b1e | Resource Scheduling Optimization components service-to-service communication. | Allows Resource Scheduling Optimization components service-to-service communication. | Admin |
 

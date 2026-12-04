@@ -22,7 +22,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Runtime.All | 6c3012bf-22c1-4bb5-959b-dff738314144 | Access Azure API Connections runtime service API | Have full access to the Azure API Connection service. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Runtime.All | 6c3012bf-22c1-4bb5-959b-dff738314144 | Access Azure API Connections runtime service API | Have full access to the Azure API Connection service. | User |
 

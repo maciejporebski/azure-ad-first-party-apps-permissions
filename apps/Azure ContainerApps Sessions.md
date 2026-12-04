@@ -17,7 +17,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Sessions.ReadWrite.All | 2843164f-ca31-473a-9198-ceaeb95e59b1 | Sessions.ReadWrite.All | Allows the client application to create and execute sessions that user has access to |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Sessions.ReadWrite.All | 2843164f-ca31-473a-9198-ceaeb95e59b1 | Sessions.ReadWrite.All | Allows the client application to create and execute sessions that user has access to | User |
 

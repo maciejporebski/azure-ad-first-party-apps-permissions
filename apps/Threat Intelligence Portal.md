@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| ThreatIntelligence.Read.All | b69a4614-e6f7-466f-ba30-ae056b6bb71e | Read all Threat Intelligence Information | Allows the app to read threat intelligence information, such as indicators, observations, and articles, on behalf of the signed-in user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| ThreatIntelligence.Read.All | b69a4614-e6f7-466f-ba30-ae056b6bb71e | Read all Threat Intelligence Information | Allows the app to read threat intelligence information, such as indicators, observations, and articles, on behalf of the signed-in user. | Admin |
 

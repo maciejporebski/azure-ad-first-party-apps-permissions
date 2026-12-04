@@ -24,10 +24,10 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| SecurityCompliance.Partner.PAM.Read | 7e74464c-f542-4c0c-971f-e8cdea6d42ec | SecurityCompliance.Partner.PAM.Read | Permission to call SecurityCompliance.Partner.PAM Get APIs |
-| SecurityCompliance.Partner.PAM.Write | 6f1cb724-ee7a-43dd-bd05-eb857c2437e9 | SecurityCompliance.Partner.PAM.Write | Permission to call SecurityCompliance.Partner.PAM Write-able APIs |
-| SecurityCompliance.RBAC.Read | 89097d12-d859-4132-ad3c-7686b425c915 | SecurityCompliance.RBAC.Read | Permission to call SecurityCompliance.RBAC Get APIs |
-| SecurityCompliance.RBAC.Write | 0fdc138f-104d-49e5-9b9c-21d99078cc35 | SecurityCompliance.RBAC.Write | Permission to call SecurityCompliance.RBAC write-able APIs |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| SecurityCompliance.Partner.PAM.Read | 7e74464c-f542-4c0c-971f-e8cdea6d42ec | SecurityCompliance.Partner.PAM.Read | Permission to call SecurityCompliance.Partner.PAM Get APIs | User |
+| SecurityCompliance.Partner.PAM.Write | 6f1cb724-ee7a-43dd-bd05-eb857c2437e9 | SecurityCompliance.Partner.PAM.Write | Permission to call SecurityCompliance.Partner.PAM Write-able APIs | User |
+| SecurityCompliance.RBAC.Read | 89097d12-d859-4132-ad3c-7686b425c915 | SecurityCompliance.RBAC.Read | Permission to call SecurityCompliance.RBAC Get APIs | User |
+| SecurityCompliance.RBAC.Write | 0fdc138f-104d-49e5-9b9c-21d99078cc35 | SecurityCompliance.RBAC.Write | Permission to call SecurityCompliance.RBAC write-able APIs | User |
 

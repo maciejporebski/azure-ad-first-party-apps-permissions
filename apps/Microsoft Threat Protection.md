@@ -33,10 +33,10 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| AdvancedHunting.Read | 15f11de4-5113-4268-a2d1-0bad43d781f9 | Run advanced hunting queries | Allows the app to run advanced hunting queries, that the signed-in user can execute. |
-| CustomDetections.ReadWrite | ddbb8d0c-c86b-4ece-bcb7-0f031a9cf103 | Read and write custom detection rules | Allows the app to create or update any custom detection rule that the signed in user can |
-| Incident.Read | 12c153a4-4204-4224-aa3c-4626e2f47c2b | Read incidents | Allows the app to read any incident that the signed in user can access |
-| Incident.ReadWrite | 2af415cc-88cf-4146-a0c8-444c3a80d5db | Read and write incidents | Allows the app to create, read or update any incident that the signed in user can create, read or update |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| AdvancedHunting.Read | 15f11de4-5113-4268-a2d1-0bad43d781f9 | Run advanced hunting queries | Allows the app to run advanced hunting queries, that the signed-in user can execute. | Admin |
+| CustomDetections.ReadWrite | ddbb8d0c-c86b-4ece-bcb7-0f031a9cf103 | Read and write custom detection rules | Allows the app to create or update any custom detection rule that the signed in user can | Admin |
+| Incident.Read | 12c153a4-4204-4224-aa3c-4626e2f47c2b | Read incidents | Allows the app to read any incident that the signed in user can access | Admin |
+| Incident.ReadWrite | 2af415cc-88cf-4146-a0c8-444c3a80d5db | Read and write incidents | Allows the app to create, read or update any incident that the signed in user can create, read or update | Admin |
 

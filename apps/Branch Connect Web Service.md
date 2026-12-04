@@ -20,8 +20,8 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Bcos.IsvPartner | 33cd71af-81fb-4558-b105-eb7a5f4c3191 | Bcos.IsvPartner | ISV parter access to opt in or opt out Path Feedback |
-| intratenant.access | fa7e7dba-1436-4a97-8144-94896b64b1bb | intratenant.access | General access to Branch Connect tenanted resources |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Bcos.IsvPartner | 33cd71af-81fb-4558-b105-eb7a5f4c3191 | Bcos.IsvPartner | ISV parter access to opt in or opt out Path Feedback | Admin |
+| intratenant.access | fa7e7dba-1436-4a97-8144-94896b64b1bb | intratenant.access | General access to Branch Connect tenanted resources | Admin |
 

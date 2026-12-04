@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| issuance.default | 1498e9cd-61d0-4068-b918-627d7ead8386 | Issuance.default | Allows the user to present access token during issuance |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| issuance.default | 1498e9cd-61d0-4068-b918-627d7ead8386 | Issuance.default | Allows the user to present access token during issuance | User |
 

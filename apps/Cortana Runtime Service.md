@@ -18,7 +18,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| BingCortana-Internal.ReadWrite | c9265686-1717-4d25-a640-1f46263a162c | BingCortana-Internal.ReadWrite | Permission for internal Cortana applications |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| BingCortana-Internal.ReadWrite | c9265686-1717-4d25-a640-1f46263a162c | BingCortana-Internal.ReadWrite | Permission for internal Cortana applications | Admin |
 

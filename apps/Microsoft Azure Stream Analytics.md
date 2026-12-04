@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | 27fa5b85-cf15-41f1-a29d-2e44dde75208 | Stream Analytics access to Power BI | Stream Analytics access to Power BI |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | 27fa5b85-cf15-41f1-a29d-2e44dde75208 | Stream Analytics access to Power BI | Stream Analytics access to Power BI | User |
 

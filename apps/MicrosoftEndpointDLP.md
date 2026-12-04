@@ -18,7 +18,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Device.Read | 60b235bc-7419-4bde-8dda-c6d389fde4bc | Read device profiles | Allows the app to read device profiles. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Device.Read | 60b235bc-7419-4bde-8dda-c6d389fde4bc | Read device profiles | Allows the app to read device profiles. | Admin |
 

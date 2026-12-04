@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | d0ee7be9-09ed-4def-83f2-6e72005521f7 | Sign in to Windows | Allow the application to sign in to Windows on behalf of the signed-in user |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | d0ee7be9-09ed-4def-83f2-6e72005521f7 | Sign in to Windows | Allow the application to sign in to Windows on behalf of the signed-in user | User |
 

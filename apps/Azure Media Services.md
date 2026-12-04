@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| access_media_service | 59f34ebf-a919-4365-9cc3-00193275099c | Access azure media service as signed-in user | Azure media service API allows creating, modifying, viewing & deleting of media assets |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| access_media_service | 59f34ebf-a919-4365-9cc3-00193275099c | Access azure media service as signed-in user | Azure media service API allows creating, modifying, viewing & deleting of media assets | User |
 

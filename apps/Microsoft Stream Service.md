@@ -18,7 +18,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| access_microsoftstream_service | 2185b81d-ed0a-4219-9b20-d8fa6bd53097 | Access Microsoft Stream as a signed-in user | Microsoft Stream is a fully managed SaaS service for enterprise customers in which users can upload, share and view videos. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| access_microsoftstream_service | 2185b81d-ed0a-4219-9b20-d8fa6bd53097 | Access Microsoft Stream as a signed-in user | Microsoft Stream is a fully managed SaaS service for enterprise customers in which users can upload, share and view videos. | User |
 

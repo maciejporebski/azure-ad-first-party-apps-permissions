@@ -15,7 +15,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| access_as_user | a8e1b7d1-244b-455f-8b7b-582fc2d2ae21 | Access Recommended (IROC) as the signed-in user | Allow the app to access the Recommended (IROC) API on behalf of the signed-in user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| access_as_user | a8e1b7d1-244b-455f-8b7b-582fc2d2ae21 | Access Recommended (IROC) as the signed-in user | Allow the app to access the Recommended (IROC) API on behalf of the signed-in user. | User |
 

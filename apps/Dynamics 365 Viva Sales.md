@@ -32,7 +32,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| access_as_user | 030ecff8-f6dd-4406-a014-0cce6836cf54 | Office can act as the user | Enable Office to call the add-in's web APIs with the same rights as the current user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| access_as_user | 030ecff8-f6dd-4406-a014-0cce6836cf54 | Office can act as the user | Enable Office to call the add-in's web APIs with the same rights as the current user. | User |
 

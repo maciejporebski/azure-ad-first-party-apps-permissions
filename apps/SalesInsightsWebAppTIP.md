@@ -22,7 +22,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| Insights.Read | b2561479-f12f-4005-afb5-de460db8b586 | Insights.Read | Get conversation intelligence insights |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| Insights.Read | b2561479-f12f-4005-afb5-de460db8b586 | Insights.Read | Get conversation intelligence insights | User |
 

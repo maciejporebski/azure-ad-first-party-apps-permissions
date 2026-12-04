@@ -18,7 +18,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | d079d0df-9773-4880-8129-d0f087474a78 | Access as the signed-in user | Microsoft Invoicing for Office 365 |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | d079d0df-9773-4880-8129-d0f087474a78 | Access as the signed-in user | Microsoft Invoicing for Office 365 | User |
 

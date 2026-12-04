@@ -99,8 +99,8 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| shredder.files.read | 96d4258f-9187-4e6c-b031-724e789b9323 | Shredder.Files.Read | Permission to read files via shredder service |
-| User.Read.All | ff7ac806-f9c8-40b6-b133-f3412d436c54 | User.Read.All | Scope to read user content for reuse scenarios via this app (shredder service) |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| shredder.files.read | 96d4258f-9187-4e6c-b031-724e789b9323 | Shredder.Files.Read | Permission to read files via shredder service | User |
+| User.Read.All | ff7ac806-f9c8-40b6-b133-f3412d436c54 | User.Read.All | Scope to read user content for reuse scenarios via this app (shredder service) | User |
 

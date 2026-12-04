@@ -18,7 +18,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| PushChannel.ReadWrite.All | 898f9f5d-bf7c-4bf5-97ed-39cda772c50a | Connect to PushChannel | Allows the user to connect to PushChannel for Fluid applications |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| PushChannel.ReadWrite.All | 898f9f5d-bf7c-4bf5-97ed-39cda772c50a | Connect to PushChannel | Allows the user to connect to PushChannel for Fluid applications | Admin |
 

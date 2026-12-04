@@ -20,7 +20,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| User.Access | 1ea0ab9c-b888-476f-aca9-0fc9a53b483a | Access Windows Virtual Desktop | Allow the application to access Windows Virtual Desktop on your behalf. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| User.Access | 1ea0ab9c-b888-476f-aca9-0fc9a53b483a | Access Windows Virtual Desktop | Allow the application to access Windows Virtual Desktop on your behalf. | User |
 

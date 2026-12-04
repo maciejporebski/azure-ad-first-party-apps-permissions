@@ -18,7 +18,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| EndUser.Access | 5184a2ce-115e-4318-9526-df3e39c2e839 | EndUser.Access | For IW service test |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| EndUser.Access | 5184a2ce-115e-4318-9526-df3e39c2e839 | EndUser.Access | For IW service test | Admin |
 

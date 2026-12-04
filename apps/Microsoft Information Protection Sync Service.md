@@ -18,7 +18,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| UnifiedPolicy.User.Read | 34f7024b-1bed-402f-9664-f5316a1e1b4a | Read all unified policies a user has access to. | Read all unified policies a user has access to. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| UnifiedPolicy.User.Read | 34f7024b-1bed-402f-9664-f5316a1e1b4a | Read all unified policies a user has access to. | Read all unified policies a user has access to. | User |
 

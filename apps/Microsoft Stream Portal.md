@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| access_microsoftstream_embed | f910c36a-d6f0-4c9e-ad40-2c6ba3858769 | Access Microsoft Stream Embed as a signed-in user | Microsoft Stream Embed is the embeded experience for the enterprise video service. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| access_microsoftstream_embed | f910c36a-d6f0-4c9e-ad40-2c6ba3858769 | Access Microsoft Stream Embed as a signed-in user | Microsoft Stream Embed is the embeded experience for the enterprise video service. | User |
 

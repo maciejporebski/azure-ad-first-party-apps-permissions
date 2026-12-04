@@ -15,7 +15,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | 6d5e3e08-a070-48ab-8fcf-c18b18527a3c | Access SFBMRA API | Allow the application to access SFBMRA on behalf of the signed-in user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | 6d5e3e08-a070-48ab-8fcf-c18b18527a3c | Access SFBMRA API | Allow the application to access SFBMRA on behalf of the signed-in user. | User |
 

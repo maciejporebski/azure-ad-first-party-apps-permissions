@@ -17,7 +17,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| VNET.ReadWrite | 9d4d9b26-9ecf-4796-ab43-702f556bc88c | VNET.ReadWrite | Allows control plane operations of VNETs owned by the user |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| VNET.ReadWrite | 9d4d9b26-9ecf-4796-ab43-702f556bc88c | VNET.ReadWrite | Allows control plane operations of VNETs owned by the user | User |
 

@@ -16,7 +16,7 @@ Your application runs as a background service or daemon without a signed-in user
 ## Delegated Permissions
 Your application needs to access the API as the signed-in user. 
 
-| Role | Role Id | Display Name | Description |
-|---|---|---|---|
-| user_impersonation | b2aaadb6-d62b-48f5-a451-e45345c6d980 | Have access to Data Export Service for Microsoft Dynamics 365 API | Allow the application access to the Data Export Service for Microsoft Dynamics 365 API on behalf of the signed-in user. |
+| Role | Role Id | Display Name | Description | Consent Type |
+|---|---|---|---|---|
+| user_impersonation | b2aaadb6-d62b-48f5-a451-e45345c6d980 | Have access to Data Export Service for Microsoft Dynamics 365 API | Allow the application access to the Data Export Service for Microsoft Dynamics 365 API on behalf of the signed-in user. | User |
 
