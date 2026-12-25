@@ -62,7 +62,6 @@
 | [CABProvisioning](<apps/CABProvisioning.md>) | 5da7367f-09c8-493e-8fd4-638089cddec3 |
 | [Call Recorder](<apps/Call Recorder.md>) | 4580fd1d-e5a3-4f56-9ad1-aab0e3bf8f76 |
 | [CAP Neptune Prod CM Prod ](<apps/CAP Neptune Prod CM Prod .md>) | https://licensing.powerplatform.microsoft.com/auth<br>ab158d9a-0b5c-4cc3-bb2b-f6646581e4e4 |
-| [CCM_Pricing_PROD](<apps/CCM_Pricing_PROD.md>) | 91a53dc4-b25b-482c-8e83-8d7ac7065b17 |
 | [CloudLicensingSystem](<apps/CloudLicensingSystem.md>) | de247707-4e4a-47d6-89fd-3c632f870b34<br>https://cloudlicensing.microsoft.com |
 | [CommComplianceApp](<apps/CommComplianceApp.md>) | 87251ad4-d513-4246-8138-b40d418b9005<br>https://substrate.office.com/CommComplianceApp<br>https://substrate.office.com/CommsComplianceService |
 | [Common Data Service License Management](<apps/Common Data Service License Management.md>) | https://licensing.appsplatform.us<br>https://high.licensing.powerplatform.microsoft.us<br>https://gov.licensing.powerplatform.microsoft.us<br>https://licensing.powerplatform.microsoft.com<br>https://licensing-tip.powerplatform.microsoft.com<br>1c2909a7-6432-4263-a70d-929a3c1f9ee5<br>https://licensing-test.powerplatform.microsoft.com |
